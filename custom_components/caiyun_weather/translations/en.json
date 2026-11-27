@@ -1,0 +1,25 @@
+{
+  "title": "Caiyun Weather",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Caiyun Weather",
+        "description": "Enter a Caiyun Token, or an App Key and its App Secret.",
+        "data": {
+          "name": "Location name",
+          "longitude": "Longitude",
+          "latitude": "Latitude",
+          "api_key": "Token or App Key",
+          "app_secret": "App Secret (signed authentication)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Check the credentials and API permissions.",
+      "cannot_connect": "Weather data is unavailable. Check the connection and API quota."
+    },
+    "abort": {
+      "already_configured": "This location is already configured."
+    }
+  }
+}

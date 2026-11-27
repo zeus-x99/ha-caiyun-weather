@@ -1,0 +1,25 @@
+{
+  "title": "彩云天气",
+  "config": {
+    "step": {
+      "user": {
+        "title": "彩云天气",
+        "description": "使用 Token 时只需填写 Token。使用签名认证时，请同时填写 App Key 和 App Secret。",
+        "data": {
+          "name": "地点名称",
+          "longitude": "经度",
+          "latitude": "纬度",
+          "api_key": "Token 或 App Key",
+          "app_secret": "App Secret（签名认证）"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "请检查凭证和接口权限。",
+      "cannot_connect": "暂时无法获取天气，请检查网络和接口额度。"
+    },
+    "abort": {
+      "already_configured": "这个地点已配置。"
+    }
+  }
+}
